@@ -1,0 +1,24 @@
+PASO 1: revisar quién está logueado
+git config user.name
+git config user.email
+
+PASO 2 (OPCIONAL): si no son ustedes, loguearse
+(git config user.name "usuario")
+(git config user.email "mail@sagradoalcal.edu.ar")
+
+PASO 3: añadir y describir cambios
+(git status)
+(git add)
+(git commit)
+
+PASO 4: preparar rama y destino
+(git branch -M main)
+(git remote add origin "URL")
+
+PASO 5 (OPCIONAL): verificar destino y borrarlo, para después añadir el nuestro
+git remote -v 
+git remote remove origin (borra la URL de destino actual)
+git remote add origin (comando que añade la URL de destino)
+
+PASO 6: subir los cambios
+git push u- origin main ("empujar" cambios)
