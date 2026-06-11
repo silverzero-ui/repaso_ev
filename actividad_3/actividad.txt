@@ -1,0 +1,3 @@
+a)las 3 areas son el directorio de trabajo que es donde esta lo que queremos subir,esta el staging area que es a donde subimos los archivos y el repositorio local que es la carpeta donde se guarda todo
+b)aparece en modified porque fue modificado
+c) 
